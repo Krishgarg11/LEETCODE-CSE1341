@@ -12,6 +12,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Krishgarg11/LEETCODE-CSE1341/tree/master/0013-roman-to-integer) |
+| [0672-bulb-switcher-ii](https://github.com/Krishgarg11/LEETCODE-CSE1341/tree/master/0672-bulb-switcher-ii) |
 | [2469-convert-the-temperature](https://github.com/Krishgarg11/LEETCODE-CSE1341/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Krishgarg11/LEETCODE-CSE1341/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Krishgarg11/LEETCODE-CSE1341/tree/master/2769-find-the-maximum-achievable-number) |
@@ -34,4 +35,16 @@
 |  |
 | ------- |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Krishgarg11/LEETCODE-CSE1341/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Krishgarg11/LEETCODE-CSE1341/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Krishgarg11/LEETCODE-CSE1341/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Krishgarg11/LEETCODE-CSE1341/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
