@@ -47,4 +47,12 @@
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Krishgarg11/LEETCODE-CSE1341/tree/master/0672-bulb-switcher-ii) |
+## Tree
+|  |
+| ------- |
+| [2236-root-equals-sum-of-children](https://github.com/Krishgarg11/LEETCODE-CSE1341/tree/master/2236-root-equals-sum-of-children) |
+## Binary Tree
+|  |
+| ------- |
+| [2236-root-equals-sum-of-children](https://github.com/Krishgarg11/LEETCODE-CSE1341/tree/master/2236-root-equals-sum-of-children) |
 <!---LeetCode Topics End-->
